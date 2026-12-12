@@ -650,7 +650,7 @@ This makes it easy to understand and test the parking-control logic without requ
 16. Verify that the onboard LED turns **ON when both parking slots are occupied**.
 17. Press a slot button again to simulate the vehicle leaving the parking space.
 
-## Expected Output
+##  Output
 
 ### Initially – Both Slots Available
 
